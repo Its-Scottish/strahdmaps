@@ -1,0 +1,45 @@
+{
+  "id": "itsscottish-strahd-maps",
+  "title": "ItsScottish Strahd Maps",
+  "version": "1.0.0",
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14"
+  },
+  "description": "<p>A collection of maps for Curse of Strahd.</p><p>All maps are Walled, Lit and have working teleporters. Just install, populate and play!</p>",
+  "authors": [
+    {
+      "name": "ItsScottish (Matthew)",
+      "email": "Scottish1011@gmail.com",
+      "url": "https://ko-fi.com/itsscottish",
+      "discord": "ItsScottish",
+      "flags": {}
+    }
+  ],
+  "flags": {
+    "canUpload": true
+  },
+  "packs": [
+    {
+      "name": "itsscottish-strahd-maps",
+      "label": "ItsScottish Strahd Maps",
+      "path": "packs/itsscottish-strahd-maps",
+      "type": "Scene",
+      "system": "dnd5e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    }
+  ],
+  "relationships": {
+    "requires": [
+      {
+        "id": "fxmaster",
+        "type": "module",
+        "compatibility": {}
+      }
+    ]
+  }
+}
